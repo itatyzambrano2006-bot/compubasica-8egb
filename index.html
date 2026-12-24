@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | CompuBasica 8.vo EGB</title>
+    <style>
+        :root {
+            --primario: #1e3a8a;
+            --secundario: #2563eb;
+            --acento: #0ea5e9;
+            --fondo: #f1f5f9;
+            --texto: #1e293b;
+            --blanco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--fondo);
+            color: var(--texto);
+            line-height: 1.65;
+        }
+
+        header {
+            background-color: var(--primario);
+            color: var(--blanco);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 1.25rem;
+        }
+
+        nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--blanco);
+            text-decoration: none;
+            padding: 7px 14px;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.12);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover, nav a.activo {
+            background-color: var(--acento);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primario), var(--secundario));
+            color: var(--blanco);
+            padding: 55px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .hero-texto {
+            flex: 1 1 380px;
+        }
+
+        .hero-texto h2 {
+            font-size: 2rem;
+            margin-bottom: 14px;
+        }
+
+        .hero-texto p {
+            font-size: 1.05rem;
+            margin-bottom: 22px;
+            opacity: 0.96;
+        }
+
+        .botones-hero {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primario {
+            background-color: var(--blanco);
+            color: var(--primario);
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-secundario {
+            background-color: #0284c7;
+            color: var(--blanco);
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero-img {
+            flex: 0 1 320px;
+            text-align: center;
+        }
+
+        .seccion {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 6%;
+        }
+
+        .seccion h2 {
+            color: var(--primario);
+            margin-bottom: 10px;
+            font-size: 1.6rem;
+        }
+
+        .seccion > p {
+            color: #475569;
+            margin-bottom: 24px;
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--blanco);
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--secundario);
+        }
+
+        .card h3 {
+            color: var(--primario);
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #475569;
+            margin-bottom: 16px;
+        }
+
+        .link-pagina {
+            display: inline-block;
+            color: var(--secundario);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .link-pagina:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CompuBasica 8.vo EGB</h1>
+        <nav>
+            <a href="index.html" class="activo">Inicio</a>
+            <a href="modulos.html">Modulos Teoricos</a>
+            <a href="practica.html">Guia Practica</a>
+            <a href="evaluacion.html">Evaluacion</a>
+		 <a href="nuevo1.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-texto">
+            <h2>Dise&ntilde;o e Implementación de Plataforma Web Educativa</h2>
+            <p>Recurso digital creado para fortalecer los conocimientos básicos de computación en estudiantes que ingresan a <strong>Octavo Año de Educación General Básica (EGB)</strong>, facilitando su transición hacia niveles de mayor exigencia académica.</p>
+            <div class="botones-hero">
+                <a href="modulos.html" class="btn-primario">Ir a Módulos de Estudio </a>
+                <a href="evaluacion.html" class="btn-secundario">Hacer Autoevaluación</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <!-- Ilustración SVG de computadora educativa -->
+            <svg width="260" height="190" viewBox="0 0 260 190" xmlns="http://www.w3.org/2000/svg">
+                <rect x="35" y="15" width="190" height="125" rx="12" fill="#0f172a" stroke="#93c5fd" stroke-width="4"/>
+                <rect x="47" y="27" width="166" height="101" rx="6" fill="#e0f2fe"/>
+                <rect x="62" y="42" width="75" height="10" rx="4" fill="#1e3a8a"/>
+                <rect x="62" y="60" width="135" height="8" rx="4" fill="#0284c7"/>
+                <rect x="62" y="75" width="115" height="8" rx="4" fill="#38bdf8"/>
+                <circle cx="178" cy="103" r="14" fill="#16a34a"/>
+                <polygon points="173,103 177,107 185,98" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="108" y="140" width="44" height="18" fill="#cbd5e1"/>
+                <rect x="80" y="158" width="100" height="10" rx="5" fill="#e2e8f0"/>
+            </svg>
+        </div>
+    </section>
+
+    <div class="seccion">
+        <h2>¿Por qué es importante este refuerzo en 8.º de EGB?</h2>
+        <p>Al iniciar la educación básica superior, los estudiantes utilizan con mayor frecuencia documentos digitales, presentaciones, carpetas organizadas e internet para investigar.</p>
+
+        <div class="grid-cards">
+            <div class="card">
+                <h3>1. Bases Claras de Informática</h3>
+                <p>Comprende cómo interactúan el hardware, el software y el sistema operativo sin memorizar conceptos sin sentido.</p>
+                <a href="modulos.html" class="link-pagina">Abrir Módulos Teóricos </a>
+            </div>
+            <div class="card">
+                <h3>2. Hábitos en el Computador</h3>
+                <p>Aprende a guardar archivos en su lugar, usar atajos del teclado y redactar tareas limpias y ordenadas.</p>
+                <a href="practica.html" class="link-pagina">Abrir Guía Práctica </a>
+            </div>
+            <div class="card">
+                <h3>3. Comprobación de Aprendizaje</h3>
+                <p>Resuelve un cuestionario interactivo para detectar qué temas dominas y cuáles conviene repasar.</p>
+                <a href="evaluacion.html" class="link-pagina">Ir a la Evaluación </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Plataforma Web Educativa para 8.º Año de Educación General Básica (EGB) | Proyecto Académico 2026</p>
+    </footer>
+
+</body>
+</html>

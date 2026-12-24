@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Práctica | CompuBásica 8.º EGB</title>
+    <style>
+        :root {
+            --primario: #1e3a8a;
+            --secundario: #2563eb;
+            --acento: #0ea5e9;
+            --fondo: #f1f5f9;
+            --texto: #1e293b;
+            --blanco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--fondo);
+            color: var(--texto);
+            line-height: 1.65;
+        }
+
+        header {
+            background-color: var(--primario);
+            color: var(--blanco);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 1.25rem;
+        }
+
+        nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--blanco);
+            text-decoration: none;
+            padding: 7px 14px;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.12);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover, nav a.activo {
+            background-color: var(--acento);
+        }
+
+        .banner {
+            background-color: var(--primario);
+            color: var(--blanco);
+            padding: 35px 6%;
+            text-align: center;
+        }
+
+        .contenedor {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 0 6%;
+        }
+
+        .card {
+            background: var(--blanco);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        .card h2, .card h3 {
+            color: var(--primario);
+            margin-bottom: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 11px 14px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #dbeafe;
+            color: var(--primario);
+        }
+
+        ol {
+            margin-left: 22px;
+        }
+
+        ol li {
+            margin-bottom: 10px;
+        }
+
+        .barra-inferior {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 28px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            background-color: var(--secundario);
+            color: var(--blanco);
+            padding: 11px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: var(--primario);
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>💻 CompuBásica 8.º EGB</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="modulos.html">Módulos Teóricos</a>
+            <a href="practica.html" class="activo">Guía Práctica</a>
+            <a href="evaluacion.html">Evaluación</a>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <h2>Guía Práctica y Atajos Esenciales</h2>
+        <p>Aprende a trabajar más rápido y de forma ordenada en el computador.</p>
+    </div>
+
+    <div class="contenedor">
+        <div class="card">
+            <h2>Atajos de Teclado Más Útiles</h2>
+            <p>Usar combinaciones de teclas agiliza el trabajo escolar y reduce errores repetitivos.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Atajo</th>
+                        <th>Acción</th>
+                        <th>¿Cuándo usarlo?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Ctrl + C</strong></td>
+                        <td>Copiar</td>
+                        <td>Al duplicar texto, imágenes o archivos seleccionados.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + X</strong></td>
+                        <td>Cortar</td>
+                        <td>Al mover un texto o archivo de un lugar a otro.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + V</strong></td>
+                        <td>Pegar</td>
+                        <td>Para colocar lo que copiaste o cortaste en el destino.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + Z</strong></td>
+                        <td>Deshacer</td>
+                        <td>Para revertir un borrado o cambio accidental.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + G</strong> / <strong>Ctrl + S</strong></td>
+                        <td>Guardar</td>
+                        <td>Para conservar tus avances antes de cerrar un documento.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h3>Ejercicio Guiado para Practicar en Casa</h3>
+            <ol>
+                <li>Crea en el Escritorio una carpeta llamada <strong>Practicas_8vo</strong>.</li>
+                <li>Dentro de ella, crea dos subcarpetas: <strong>Textos</strong> y <strong>Imagenes</strong>.</li>
+                <li>Abre un editor de texto, escribe un resumen de 5 líneas sobre las partes del computador y guárdalo dentro de <strong>Textos</strong> como <em>resumen_pc.txt</em>.</li>
+                <li>Practica seleccionar una frase, copiarla (<strong>Ctrl + C</strong>), pegarla abajo (<strong>Ctrl + V</strong>) y deshacerla (<strong>Ctrl + Z</strong>).</li>
+            </ol>
+        </div>
+
+        <div class="barra-inferior">
+            <a href="modulos.html" class="btn">← Volver a Módulos</a>
+            <a href="evaluacion.html" class="btn">Ir a la Evaluación →</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Plataforma Web Educativa para 8.º Año de Educación General Básica (EGB) | Proyecto Académico 2026</p>
+    </footer>
+
+</body>
+</html>

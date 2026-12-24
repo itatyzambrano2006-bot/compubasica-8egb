@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación | CompuBásica 8.º EGB</title>
+    <style>
+        :root {
+            --primario: #1e3a8a;
+            --secundario: #2563eb;
+            --acento: #0ea5e9;
+            --fondo: #f1f5f9;
+            --texto: #1e293b;
+            --blanco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--fondo);
+            color: var(--texto);
+            line-height: 1.65;
+        }
+
+        header {
+            background-color: var(--primario);
+            color: var(--blanco);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 1.25rem;
+        }
+
+        nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--blanco);
+            text-decoration: none;
+            padding: 7px 14px;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.12);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover, nav a.activo {
+            background-color: var(--acento);
+        }
+
+        .contenedor {
+            max-width: 820px;
+            margin: 35px auto;
+            padding: 0 6%;
+        }
+
+        .caja-quiz {
+            background: var(--blanco);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+        .caja-quiz h2 {
+            color: var(--primario);
+            margin-bottom: 8px;
+        }
+
+        .caja-quiz > p {
+            color: #475569;
+            margin-bottom: 24px;
+        }
+
+        .pregunta {
+            margin-bottom: 22px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .pregunta p {
+            font-weight: bold;
+            color: var(--primario);
+            margin-bottom: 8px;
+        }
+
+        .pregunta label {
+            display: block;
+            padding: 6px 10px;
+            margin-bottom: 5px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .pregunta label:hover {
+            background-color: #f1f5f9;
+        }
+
+        .btn-evaluar {
+            width: 100%;
+            background-color: var(--secundario);
+            color: var(--blanco);
+            border: none;
+            padding: 13px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn-evaluar:hover {
+            background-color: var(--primario);
+        }
+
+        #resultado-quiz {
+            margin-top: 20px;
+            padding: 16px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            display: none;
+        }
+
+        .volver-inicio {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--primario);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>💻 CompuBásica 8.º EGB</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="modulos.html">Módulos Teóricos</a>
+            <a href="practica.html">Guía Práctica</a>
+            <a href="evaluacion.html" class="activo">Evaluación</a>
+        </nav>
+    </header>
+
+    <div class="contenedor">
+        <div class="caja-quiz">
+            <h2>Autoevaluación Diagnóstica</h2>
+            <p>Responde estas 5 preguntas y revisa tu resultado al instante.</p>
+
+            <div class="pregunta">
+                <p>1. ¿Qué corresponde al hardware de un computador?</p>
+                <label><input type="radio" name="p1" value="0"> El sistema operativo Windows</label>
+                <label><input type="radio" name="p1" value="1"> El teclado, ratón y monitor</label>
+                <label><input type="radio" name="p1" value="0"> Un navegador web</label>
+            </div>
+
+            <div class="pregunta">
+                <p>2. ¿Para qué sirven las carpetas al organizar archivos?</p>
+                <label><input type="radio" name="p2" value="1"> Para agrupar documentos de forma ordenada por tema o materia</label>
+                <label><input type="radio" name="p2" value="0"> Para borrar programas del disco duro</label>
+                <label><input type="radio" name="p2" value="0"> Para aumentar la velocidad del internet</label>
+            </div>
+
+            <div class="pregunta">
+                <p>3. ¿Qué combinación de teclas deshace una acción reciente?</p>
+                <label><input type="radio" name="p3" value="0"> Ctrl + V</label>
+                <label><input type="radio" name="p3" value="1"> Ctrl + Z</label>
+                <label><input type="radio" name="p3" value="0"> Ctrl + C</label>
+            </div>
+
+            <div class="pregunta">
+                <p>4. ¿Qué herramienta es ideal para hacer una exposición con diapositivas?</p>
+                <label><input type="radio" name="p4" value="1"> Un programa de presentaciones</label>
+                <label><input type="radio" name="p4" value="0"> La calculadora</label>
+                <label><input type="radio" name="p4" value="0"> La papelera de reciclaje</label>
+            </div>
+
+            <div class="pregunta">
+                <p>5. ¿Cuál es una práctica segura al usar internet?</p>
+                <label><input type="radio" name="p5" value="0"> Compartir tu contraseña con compañeros</label>
+                <label><input type="radio" name="p5" value="0"> Publicar tu dirección y teléfono en redes</label>
+                <label><input type="radio" name="p5" value="1"> Usar contraseñas robustas y verificar información confiable</label>
+            </div>
+
+            <button class="btn-evaluar" onclick="calificar()">Ver Resultado</button>
+            <div id="resultado-quiz"></div>
+
+            <a href="index.html" class="volver-inicio">← Volver a la página principal</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Plataforma Web Educativa para 8.º Año de Educación General Básica (EGB) | Proyecto Académico 2026</p>
+    </footer>
+
+    <script>
+        function calificar() {
+            let puntaje = 0;
+            for (let i = 1; i <= 5; i++) {
+                const opciones = document.getElementsByName('p' + i);
+                for (const opcion of opciones) {
+                    if (opcion.checked && opcion.value === "1") {
+                        puntaje++;
+                    }
+                }
+            }
+
+            const caja = document.getElementById('resultado-quiz');
+            caja.style.display = "block";
+
+            if (puntaje >= 4) {
+                caja.style.backgroundColor = "#dcfce7";
+                caja.style.color = "#166534";
+                caja.innerHTML = `¡Muy bien! Obtuviste ${puntaje} de 5 aciertos. Dominas las bases para 8.º de EGB.`;
+            } else {
+                caja.style.backgroundColor = "#fee2e2";
+                caja.style.color = "#991b1b";
+                caja.innerHTML = `Obtuviste ${puntaje} de 5 aciertos. Revisa los Módulos Teóricos y la Guía Práctica para reforzar.`;
+            }
+        }
+    </script>
+
+</body>
+</html>
